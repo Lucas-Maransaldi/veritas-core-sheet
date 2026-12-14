@@ -99,7 +99,7 @@ Hooks.once("init", () => {
     { tab: "reputation", label: "MES.Tabs.Reputation", icon: "fa-solid fa-ranking-star" }
   );
 
-  console.info(`${MODULE_ID} | Inicializado para Foundry VTT 14.367 e D&D5e 6.0.6.`);
+  console.info(`${MODULE_ID} | Inicializado para Foundry VTT 14.371 e D&D5e 6.1.2.`);
 });
 
 Hooks.once("ready", async () => {

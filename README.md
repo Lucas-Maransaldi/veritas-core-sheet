@@ -1,9 +1,9 @@
 # Veritas Core Sheet
 
-Módulo para Foundry VTT 14.367 e D&D5e 6.0.6.
+Módulo para Foundry VTT 14.371 e D&D5e 6.1.2.
 
-Esta versão requer Foundry VTT 14.367 ou superior dentro da geração 14 e D&D5e
-6.0.6. O manifesto não declara suporte ao Foundry V13 ou ao D&D5e 5.x.
+Esta versão requer Foundry VTT 14.371 ou superior dentro da geração 14 e D&D5e
+6.1.2. O manifesto não declara suporte ao Foundry V13 ou ao D&D5e 5.x.
 
 ## Instalação
 
@@ -43,7 +43,7 @@ Publique os dois arquivos como anexos da release correspondente à versão do ma
 ## Validação de compatibilidade
 
 A revisão estática foi feita contra as APIs do Foundry V14 e o código oficial do
-D&D5e 6.0.6. A validação completa em um mundo com as versões alvo ainda precisa ser
+D&D5e 6.1.2. A validação completa em um mundo com as versões alvo ainda precisa ser
 executada. Verifique:
 
 - abertura das abas Espectro de Magia, Extra Skills, Armas, Traços e Reputação;
